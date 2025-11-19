@@ -1,0 +1,10 @@
+# Python virtual environment
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+.vscode/
